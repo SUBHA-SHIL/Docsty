@@ -1,5 +1,8 @@
 @import "tailwindcss";
-body, html {
-  background-color: rgb(26, 25, 25);
-  color: white;
+*{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+::selection{
+  color: rgb(250, 123, 4);
 }
